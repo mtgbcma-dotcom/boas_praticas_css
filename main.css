@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    color: #263238;
+}
+
+.catalogo {
+    max-width: 760px;
+    width: 92%;
+    margin: 48px auto;
+}
+
+.catalogo__cabecalho {
+    margin-bottom: 28px;
+}
+
+.catalogo__tag {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: #1565c0;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.catalogo__titulo {
+    margin-bottom: 8px;
+    font-size: 32px;
+}
+
+.catalogo__descricao {
+    color: #607d8b;
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.produto {
+    padding: 14px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    background-color: #ffffff;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.produto:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(38, 50, 56, 0.10);
+}
+
+.produto--destaque {
+    border-color: #f9a825;
+    background-color: #fffde7;
+}
+
+.produto--selecionado {
+    border-color: #1565c0;
+    box-shadow: 0 8px 22px rgba(21, 101, 192, 0.18);
+}
+
+.produto__imagem {
+    width: 100%;
+    height: 120px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.produto__imagem--clp {
+    background-color: #455a64;
+}
+
+.produto__imagem--inversor {
+    background-color: #1565c0;
+}
+
+.produto__imagem--sensor {
+    background-color: #00897b;
+}
+
+.produto__nome {
+    margin: 8px 0;
+    font-size: 1.1rem;
+}
+
+.produto__descricao {
+    min-height: 72px;
+    color: #607d8b;
+    line-height: 1.4;
+}
+
+.produto__botao {
+    width: 100%;
+    margin-top: 12px;
+    padding: 10px;
+    border: 0;
+    border-radius: 7px;
+    background-color: #263238;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.produto__botao:hover {
+    background-color: #1565c0;
+}
+
+.produto__botao--ativo {
+    background-color: #1565c0;
+}
+
+.catalogo__mensagem {
+    margin-top: 18px;
+    padding: 12px;
+    border-radius: 8px;
+    background-color: #e3f2fd;
+    color: #0d47a1;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .produtos {
+        grid-template-columns: 1fr;
+    }
+
+    .produto__descricao {
+        min-height: auto;
+    }
+}

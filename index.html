@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício boas práticas de CSS - BEM</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <main class="catalogo">
+        <div class="catalogo__cabecalho">
+            <span class="catalogo__tag">Automação Industrial</span>
+            <h1 class="catalogo__titulo">Componentes elétricos</h1>
+            <p class="catalogo__descricao">
+                Exemplo de aplicação da metodologia BEM em um catálogo simples.
+            </p>
+        </div>
+
+        <div class="produtos">
+            <article class="produto">
+                <div class="produto__imagem produto__imagem--clp" aria-hidden="true">CLP</div>
+                <h2 class="produto__nome">CLP Industrial</h2>
+                <p class="produto__descricao">
+                    Controlador para automação de máquinas e processos.
+                </p>
+                <button class="produto__botao" type="button">Selecionar</button>
+            </article>
+
+            <article class="produto produto--destaque">
+                <div class="produto__imagem produto__imagem--inversor" aria-hidden="true">IF</div>
+                <h2 class="produto__nome">Inversor de Frequência</h2>
+                <p class="produto__descricao">
+                    Controle de velocidade e partida de motores elétricos.
+                </p>
+                <button class="produto__botao" type="button">Selecionar</button>
+            </article>
+
+            <article class="produto">
+                <div class="produto__imagem produto__imagem--sensor" aria-hidden="true">S</div>
+                <h2 class="produto__nome">Sensor Indutivo</h2>
+                <p class="produto__descricao">
+                    Detecção de peças metálicas em sistemas automatizados.
+                </p>
+                <button class="produto__botao" type="button">Selecionar</button>
+            </article>
+        </div>
+
+        <p class="catalogo__mensagem" id="mensagem">
+            Selecione um componente para testar a interação.
+        </p>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
